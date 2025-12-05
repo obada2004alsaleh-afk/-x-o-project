@@ -1,0 +1,11 @@
+# Visual Studio temporary files, build results, and user-specific files
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
