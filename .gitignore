@@ -1,11 +1,24 @@
-# Visual Studio temporary files, build results, and user-specific files
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.resharper
+*.DotSettings.user
+
+# Build Folders
 bin/
 obj/
+
+# Visual Studio database files
+*.VC.db
+*.VC.VC.opendb
+
+# Rider
+.idea/
+
+# Others
+*.pdb
 *.exe
 *.dll
-*.pdb
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-.vs/
